@@ -200,5 +200,5 @@ on-mode-changed = []
     run = ['move-node-to-workspace 1', 'layout tiling']
 
 [[on-window-detected]]
-    if.app-id = 'company.thebrowser.Browser'
+    if.app-id = 'app.zen-browser.zen'
     run = ['move-node-to-workspace 1', 'layout tiling']
